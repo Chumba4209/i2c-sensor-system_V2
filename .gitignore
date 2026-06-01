@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.pio/
+.vscode/
+*.o
+*.d
+node_modules/
